@@ -99,14 +99,25 @@ Or install it by name from the dsh Plugins panel.
 
 ### Marketplace
 
-The plugin is being added to the community catalog. Until that listing is live you can add
-this package's own index source so it shows up in **Plugins -> Discover**:
+The community catalog already lists this plugin, so it appears in any market index built from
+[awesome-dsh-plugin.com](https://awesome-dsh-plugin.com). If your DSH market shows a stale
+catalog, add a daily-refreshed index source instead:
+
+**Plugins -> Discover -> Add index source**, then paste:
+
+```
+https://kun-nnn.github.io/dsh-plugin-market-index/index.json
+```
+
+That mirror is rebuilt every night by GitHub Actions (version filter accepts 0.2.1-rc.5,
+0.2.2-rc.1 and 0.2.2-rc.3), so plugins that only target newer DSH releases are listed too.
+A minimal single-entry index for this plugin alone also exists:
 
 ```
 https://raw.githubusercontent.com/KUN-NNN/deepclear-ui/main/market/index.json
 ```
 
-Add source, search `deepclear`, install.
+Then search `deepclear` and install.
 
 ## Customize
 

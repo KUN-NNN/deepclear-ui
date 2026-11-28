@@ -1,6 +1,6 @@
 # DeepClear UI
 
-![DeepClear UI: the deepseek / harness dot-matrix wordmark on the left and the mascot portrait on the right](docs/preview.jpg)
+![DeepClear UI assembling itself out of a single dot lattice: the deepseek and harness wordmarks printing in, then the mascot portrait wiping down](docs/demo.gif)
 
 A dot-matrix welcome page, a dot-printed reasoning badge and quieter chrome for the
 DeepSeek Harness web UI. One bundle — a patch row, a client half and locale metadata. No
@@ -15,6 +15,8 @@ The portrait and the wordmark share one dot pitch, scale with the window, sit on
 composer, and disappear once the session starts. The stock headline, brand mark and
 pixel-whale canvas are hidden while the page is showing, and a faint `deepclear-ui`
 signature sits in the corner.
+
+![The finished welcome page: dot-matrix wordmark on the left, halftone portrait on the right](docs/preview.jpg)
 
 **The lattice is the design.** The background field, the wordmark and the portrait all sit
 on the same dot grid, phase-aligned to the artwork, so every dot in the scene lands on its

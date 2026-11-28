@@ -1,6 +1,6 @@
 Dot-matrix appearance for DeepSeek Harness — 1.3.3.
 
-![demo](https://raw.githubusercontent.com/KUN-NNN/deepclear-ui/main/docs/demo.gif)
+![The welcome page](https://raw.githubusercontent.com/KUN-NNN/deepclear-ui/main/docs/preview.jpg)
 
 ## Install
 
